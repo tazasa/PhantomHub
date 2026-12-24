@@ -23,4 +23,4 @@ Press **Right Shift** to open the menu. Settings and config saving live in their
 
 ## Credits
 
-UI built on [Nyx](https://github.com/tazasa/nyx-ui) by **tazasa** — MIT licensed.
+UI built on [Nyx](https://github.com/tazasa/nyx-ui) by **tazasa (Me)** — MIT licensed.
